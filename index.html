@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>浜田高校 オープンスクール2025</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Noto+Sans+JP:wght@400;600;700&family=Zen+Maru+Gothic:wght@400;700&display=swap');
+        body {
+            font-family: 'Inter', 'Noto Sans JP', sans-serif;
+            /* 全体の背景を淡いパステルカラーに */
+            background-color: #fcf4f7;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        .card {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        .header {
+            /* ヘッダーのグラデーションをパステル調に変更 */
+            background-image: linear-gradient(to right, #a2c1f0, #d5aad5);
+            color: white;
+            padding: 2rem 1rem;
+            border-radius: 1rem 1rem 0 0;
+            text-align: center;
+        }
+        .header h1 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 700;
+        }
+        .header p {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            font-size: 1.25rem;
+            margin-top: 0.5rem;
+        }
+        .cta-button {
+            /* ボタンの色をパステル調に変更 */
+            background-color: #8c7bbf;
+            color: white;
+            font-weight: 600;
+            padding: 0.75rem 1.5rem;
+            border-radius: 9999px;
+            text-decoration: none;
+            transition: background-color 0.3s ease;
+            box-shadow: 0 4px 6px rgba(140, 123, 191, 0.4);
+        }
+        .cta-button:hover {
+            /* ホバー時の色もパステル調に */
+            background-color: #7a6ba8;
+        }
+        .underline-dotted {
+            /* 下に点線を追加 */
+            text-decoration: none;
+            border-bottom: 2px dotted #8c7bbf; 
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <!-- Header Section -->
+        <div class="header card mb-8">
+            <h1 class="text-4xl font-bold">浜田高校 オープンスクール2025</h1>
+            <p class="mt-2 text-xl font-light">
+                
+                <br>
+                あなたのなりたい自分を浜高で見つけよう！
+            </p>
+        </div>
+    
+        <!-- Main Content Section -->
+        <div class="card mb-8">
+            <h2 class="text-2xl font-semibold text-gray-800 mb-4">浜田高校のすべてがわかる一日！</h2>
+            <p class="text-gray-600 mb-4">
+                進路選びは、人生でとても大切な一歩です。浜田高校ってどんな学校なんだろう？ どんな先生がいるのかな？ 部活はどんな雰囲気？
+                そんな疑問をすべて解消できるのが、このオープンスクールです！
+                体験授業や部活動見学を通して、浜田高校のリアルな魅力を体感してください。
+            </p>
+            <hr class="my-6 border-gray-300">
+    
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Activities Card -->
+                <div class="bg-green-100 p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold text-green-700 mb-3">充実の体験メニュー</h3>
+                    <!-- Aligning list items using flexbox -->
+                    <ul class="list-none space-y-2 text-gray-700">
+                        <li class="flex items-start">
+                            <span class="inline-block w-40 font-bold flex-shrink-0">体験授業：</span>
+                            <span>浜田高校の先生の授業を実際に体験！</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="inline-block w-40 font-bold flex-shrink-0">部活動見学・体験：</span>
+                            <span>憧れの部活をのぞいたり、一緒に汗を流したり。</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="inline-block w-40 font-bold flex-shrink-0">在校生と話そう：</span>
+                            <span>普段の学校生活や勉強のコツを聞けるチャンス！</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="inline-block w-40 font-bold flex-shrink-0">施設見学ツアー：</span>
+                            <span>広々とした校舎や体育館など、学校の魅力を発見！</span>
+                        </li>
+                    </ul>
+                </div>
+    
+                <!-- Details Card -->
+                <div class="bg-yellow-100 p-6 rounded-xl shadow-md">
+                    <h3 class="text-xl font-bold text-yellow-800 mb-3">開催概要</h3>
+                    <ul class="space-y-2 text-gray-700">
+                        <li><strong>開催日：</strong> 2025年10月4日（土）</li>
+                        <li><strong>場所：</strong> 島根県立浜田高等学校</li>
+                        <li><strong>対象：</strong> 中学3年生とその保護者の皆さま</li>
+                    </ul>
+                </div>
+            </div>
+    
+            <hr class="my-6 border-gray-300">
+    
+            <!-- Application Section -->
+            <div class="text-center">
+                <h3 class="text-2xl font-semibold text-gray-800 mb-4">お申し込み方法</h3>
+                <p class="text-gray-600 mb-4">
+                    お申し込みは、<strong class="underline-dotted">在籍している中学校を通じて</strong>行います。
+                    詳しい案内は、中学校の先生から配付されますので、ご確認ください。
+                </p>
+                <a href="https://www.pref.shimane.lg.jp/hamada-ko/guidance/gakkou-annai.html" class="cta-button inline-block mt-4" target="_blank">
+                    学校のウェブサイトはこちら
+                </a>
+            </div>
+        </div>
+    
+        <!-- Footer Section -->
+        <div class="text-center text-gray-500 text-sm mt-8">
+            <p>&copy; 2025 島根県立浜田高等学校. All rights reserved.</p>
+        </div>
+    </div>
+
+</body>
+</html>
